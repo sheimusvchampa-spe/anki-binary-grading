@@ -1,5 +1,9 @@
 # Anki Binary Grading
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![License](https://img.shields.io/badge/license-AGPL--3.0-green)
+![Platform](https://img.shields.io/badge/platform-Anki%20Desktop-orange)
+
 **Version 1.0.0** · Anki Desktop
 
 A lightweight add-on that automatically evaluates native typed answers and maps them to two native Anki ratings: **Again (1)** for an incorrect answer and **Good (3)** for a correct answer.
