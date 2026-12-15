@@ -1,0 +1,21 @@
+Anki Binary Grading
+
+Automatically grade native typed answers using two ratings: Again (1) for incorrect answers and Good (3) for correct answers.
+
+Features:
+• Strict, deterministic answer checking with optional initial-letter case tolerance.
+• Deck selection with automatic inclusion of subdecks.
+• Native Anki answer comparison, card styles, images and audio preserved.
+• Result badge in the bottom bar and a single Continue button.
+• Press Enter to reveal the answer, then Enter again or Continue to confirm.
+• No AI, external services or additional dependencies.
+
+Configuration: Tools > Add-ons > Anki Binary Grading > Config. Enable the add-on and select your decks. Native auto-advance must be off. Spanish interface labels in v1.0.0.
+
+Scheduling: ratings are submitted through the native reviewer. No direct changes to FSRS parameters, memory states or intervals. Using two ratings instead of four can change future scheduling.
+
+Compatibility: tested on Windows with Anki Desktop 26.09.5. Other versions and platforms have not been validated; mobile and web reviews are not supported. The native comparison can highlight differences accepted by the binary policy. Third-party add-on compatibility is not guaranteed.
+
+Source code: https://github.com/sheimusvchampa-spe/anki-binary-grading
+License: AGPL-3.0-or-later
+Author: Samuel Vargas

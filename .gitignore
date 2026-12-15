@@ -1,0 +1,14 @@
+# Local Anki state and backups
+meta.json
+user_files/
+*.bak
+__pycache__/
+*.pyc
+.vscode/
+*.log
+# Local build and development artifacts
+releases/
+archive/
+backups/
+*.zip
+*.ankiaddon
