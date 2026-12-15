@@ -16,6 +16,18 @@ A lightweight add-on that automatically evaluates native typed answers and maps 
 
 ## Installation and configuration
 
+### AnkiWeb (recommended)
+
+**AnkiWeb download code: `838323553`**
+
+[Download from AnkiWeb](https://ankiweb.net/shared/info/838323553)
+
+1. Open Anki Desktop and go to Tools > Add-ons > Get Add-ons.
+2. Enter `838323553` and install the add-on.
+3. Restart Anki.
+
+### Manual installation
+
 Download `Anki_Binary_Grading_v1.0.0.ankiaddon` from the [GitHub releases page](https://github.com/sheimusvchampa-spe/anki-binary-grading/releases). In Anki Desktop, choose Tools > Add-ons > Install from file, select the package, and restart Anki.
 
 Open Tools > Add-ons > Anki Binary Grading > Config. Enable binary grading, choose the desired decks, and optionally ignore initial capitalization. The add-on is disabled by default. The card's home deck determines eligibility. Exit review before changing settings. Disable native auto-advance for binary grading.
