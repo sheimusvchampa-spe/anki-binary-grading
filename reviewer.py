@@ -263,30 +263,137 @@ def setup_reviewer(r):
 
     def answer_buttons():
         s = session
-        if s and current(s, 'answer') and s.phase in ('ready', 'checking', 'committing'):
+
+        if s and current(s, 'answer') and s.phase in (
+            'ready', 'checking', 'committing'
+        ):
             command = PREFIX + s.token
             correct = s.ease == 3
-            color = '#18794e' if correct else '#b4233b'
-            background = '#a9f5b0' if correct else '#ffb2b8'
-            foreground = '#124b2d' if correct else '#751b2a'
+
+            # Visual configuration
+            color = '#16805D' if correct else '#C53D4D'
             icon = '✓' if correct else '×'
-            label = 'Respuesta correcta' if correct else 'Respuesta incorrecta'
-            # Equal side tracks center the status itself, not the entire pair.
-            return (f'<center><div style="display:inline-grid;grid-template-columns:100px auto 100px;'
-                    f'align-items:center;vertical-align:middle;max-width:100%">'
-                    f'<span role="status" style="grid-column:2;justify-self:center;display:inline-flex;'
-                    f'align-items:center;gap:8px;padding:6px 12px;border-radius:999px;'
-                    f'font-weight:600;line-height:1.25;white-space:nowrap;'
-                    f'background:{background};color:{foreground};border:1px solid {color}">'
-                    f'<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;'
-                    f'width:18px;height:18px;flex:none;border-radius:50%;background:{color};'
-                    f'color:white;font-family:Arial,sans-serif;font-size:13px;font-weight:700">{icon}</span>'
-                    f'<span>{label}</span></span>'
-                    f'<button id="defease" title="Enter" style="grid-column:3;justify-self:start;'
-                    f'margin:0 0 0 10px;box-sizing:border-box;width:86px;min-width:0;min-height:0;'
-                    f'height:28px;padding:3px 7px;font-size:12px;line-height:1.2;white-space:nowrap" '
-                    f'onclick="pycmd(\'{command}\');">Continuar '
-                    f'<span aria-hidden="true">→</span></button></div></center>')
+            label = (
+                'Respuesta correcta'
+                if correct
+                else 'Respuesta incorrecta'
+            )
+
+            return f'''
+                <style>
+                    @keyframes abg-fade-in {{
+                        from {{ opacity: 0; }}
+                        to {{ opacity: 1; }}
+                    }}
+
+                    .abg-container {{
+                        display: grid;
+                        grid-template-columns:
+                            minmax(100px, 1fr)
+                            auto
+                            minmax(100px, 1fr);
+                        align-items: center;
+                        width: 100%;
+                        min-height: 52px;
+                        box-sizing: border-box;
+                        transform: translateY(10px);
+                    }}
+
+                    .abg-status {{
+                        grid-column: 2;
+                        justify-self: center;
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 9px;
+                        padding: 8px 15px;
+                        border-radius: 8px;
+                        background: {color};
+                        color: #FFFFFF;
+                        font-size: 13px;
+                        font-weight: 600;
+                        line-height: 1.25;
+                        white-space: nowrap;
+                        box-shadow:
+                            0 2px 5px rgba(0, 0, 0, 0.10);
+                        animation:
+                            abg-fade-in 120ms ease-out;
+                    }}
+
+                    .abg-icon {{
+                        font-size: 18px;
+                        font-weight: 700;
+                        line-height: 1;
+                    }}
+
+                    .abg-continue {{
+                        grid-column: 3;
+                        justify-self: start;
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 5px;
+                        margin: 0 0 0 12px;
+                        padding: 5px 10px;
+                        height: 28px;
+                        min-width: 86px;
+                        box-sizing: border-box;
+                        border: 1px solid
+                            rgba(128, 128, 128, 0.25);
+                        border-radius: 6px;
+                        background:
+                            rgba(128, 128, 128, 0.10);
+                        color: inherit;
+                        font-size: 12px;
+                        font-weight: 500;
+                        cursor: pointer;
+                        transition: background 120ms ease;
+                    }}
+
+                    .abg-continue:hover {{
+                        background:
+                            rgba(128, 128, 128, 0.20);
+                    }}
+
+                    .abg-continue:active {{
+                        background:
+                            rgba(128, 128, 128, 0.28);
+                    }}
+
+                    @media (prefers-reduced-motion: reduce) {{
+                        .abg-status {{
+                            animation: none;
+                        }}
+
+                        .abg-continue {{
+                            transition: none;
+                        }}
+                    }}
+                </style>
+
+                <div class="abg-container">
+
+                    <span class="abg-status" role="status">
+                        <span
+                            class="abg-icon"
+                            aria-hidden="true"
+                        >{icon}</span>
+                        <span>{label}</span>
+                    </span>
+
+                    <button
+                        id="defease"
+                        class="abg-continue"
+                        title="Enter"
+                        onclick="pycmd('{command}');"
+                    >
+                        Continuar
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                </div>
+            '''
+
         return original_buttons()
 
     def toggle_auto():

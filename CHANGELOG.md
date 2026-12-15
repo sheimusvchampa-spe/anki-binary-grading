@@ -1,5 +1,16 @@
 # Changelog
+## 1.0.1 — 2026-12-15
 
+### Improved
+- Redesigned correct and incorrect answer indicators.
+- Refined colors, typography, icons and rounded corners.
+- Improved vertical alignment of the result badge and Continue button.
+- Added subtle visual transitions and hover effects.
+
+### Unchanged
+- Binary grading logic.
+- Native Again/Good rating submission.
+- FSRS integration and deck configuration.
 ## 1.0.0 — 2026-12-15
 
 - Initial release based on RC4.

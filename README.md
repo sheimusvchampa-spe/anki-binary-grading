@@ -1,10 +1,10 @@
 # Anki Binary Grading
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-1.0.1-blue)
 ![License](https://img.shields.io/badge/license-AGPL--3.0-green)
 ![Platform](https://img.shields.io/badge/platform-Anki%20Desktop-orange)
 
-**Version 1.0.0** · Anki Desktop
+**Version 1.0.1** · Anki Desktop
 
 A lightweight add-on that automatically evaluates native typed answers and maps them to two native Anki ratings: **Again (1)** for an incorrect answer and **Good (3)** for a correct answer.
 
@@ -32,7 +32,7 @@ A lightweight add-on that automatically evaluates native typed answers and maps 
 
 ### Manual installation
 
-Download `Anki_Binary_Grading_v1.0.0.ankiaddon` from the [GitHub releases page](https://github.com/sheimusvchampa-spe/anki-binary-grading/releases). In Anki Desktop, choose Tools > Add-ons > Install from file, select the package, and restart Anki.
+Download `Anki_Binary_Grading_v1.0.1.ankiaddon` from the [GitHub releases page](https://github.com/sheimusvchampa-spe/anki-binary-grading/releases). In Anki Desktop, choose Tools > Add-ons > Install from file, select the package, and restart Anki.
 
 Open Tools > Add-ons > Anki Binary Grading > Config. Enable binary grading, choose the desired decks, and optionally ignore initial capitalization. The add-on is disabled by default. The card's home deck determines eligibility. Exit review before changing settings. Disable native auto-advance for binary grading.
 
