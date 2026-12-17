@@ -14,7 +14,7 @@ Configuration: Tools > Add-ons > Anki Binary Grading > Config. Enable the add-on
 
 Scheduling: ratings are submitted through the native reviewer. No direct changes to FSRS parameters, memory states or intervals. Using two ratings instead of four can change future scheduling.
 
-Compatibility: tested on Windows with Anki Desktop 26.09.5. Other versions and platforms have not been validated; mobile and web reviews are not supported. The native comparison can highlight differences accepted by the binary policy. Third-party add-on compatibility is not guaranteed.
+Compatibility: tested on Windows with Anki Desktop 26.09.5 and 26.11. Other versions and platforms have not been validated; mobile and web reviews are not supported. The native comparison can highlight differences accepted by the binary policy. Third-party add-on compatibility is not guaranteed.
 
 Source code: https://github.com/sheimusvchampa-spe/anki-binary-grading
 License: AGPL-3.0-or-later

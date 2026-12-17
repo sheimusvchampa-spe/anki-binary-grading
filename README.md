@@ -64,7 +64,7 @@ The add-on delegates rating to Anki's native reviewer. It does not directly chan
 
 ## Compatibility and limitations
 
-- Tested in personal use on Windows, Anki Desktop 26.09.5 (Qt6). Other versions, macOS and Linux have not been validated. Mobile and web reviews are not supported.
+- Tested in personal use on Windows, Anki Desktop 26.09.5 and 26.11 (Qt6). Other versions, macOS and Linux have not been validated. Mobile and web reviews are not supported.
 - Uses private reviewer APIs; future Anki releases may require changes.
 - Native comparison can highlight a difference that the binary policy accepts (e.g., initial case). The bottom badge determines the submitted rating.
 - Cards whose custom rendering hides or replaces the native comparison may fall back to native behavior or require another confirmation. Multiple native typed fields are not supported.
